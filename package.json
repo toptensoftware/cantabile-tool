@@ -1,0 +1,34 @@
+{
+  "name": "@toptensoftware/cantabile-tool",
+  "description": "A command line tool for batch editing Cantabile song and rack files",
+  "version": "0.0.1",
+  "author": "Topten Software",
+  "license": "MIT",
+  "type": "module",
+  "contributors": [
+    {
+      "name": "Brad Robinson",
+      "email": "contact@toptensoftware.com"
+    }
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/toptensoftware/cantabile-tool"
+  },
+  "bin": {
+    "cantabile-tool": "./cli.js"
+  },
+  "dependencies": {
+    "@toptensoftware/clargs": "github:toptensoftware/clargs",
+    "@types/node": "^26.1.1"
+  },
+  "devDependencies": {
+    "oxlint": "^1.75.0",
+    "typescript": "^7.0.2"
+  },
+  "scripts": {
+    "check": "npm run check:lint && npm run check:types",
+    "check:lint": "oxlint",
+    "check:types": "tsc --noEmit -p jsconfig.json"
+  }
+}
