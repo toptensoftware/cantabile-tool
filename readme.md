@@ -6,7 +6,7 @@ Currently it supports:
 
 * Batch remapping of ports from one object/port to another
 * Listing all racks in a set of songs/racks
-* Batch removal of a linked from from songs
+* Batch removal of a linked racks from from songs
 
 
 ## WARNING
