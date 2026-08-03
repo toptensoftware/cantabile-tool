@@ -244,10 +244,10 @@ function mapRoutesCommand(args)
                         }
 
                         // Update it
-                        if (to.targetKind)
-                            item.targetKind = to.targetKind;
-                        if (to.targetName)
-                            item.targetName = to.targetName;
+                        if (to.objectKind)
+                            item.targetKind = to.objectKind;
+                        if (to.objectName)
+                            item.targetName = to.objectName;
                         if (to.portName)
                             item.targetPort = to.portName;
 

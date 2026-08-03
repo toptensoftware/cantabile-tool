@@ -13,7 +13,7 @@
                 "<node_internals>/**"
             ],
             "program": "${workspaceFolder}\\cli.js",
-            "args": [ "listRacks", "--songs", "--racks", "--from:OutputPortProvider||Main Speakers", "--to:||PostRack: MSP"  ],
+            "args": [ "mapRoutes", "--songs", "--racks", "--from:OutputPortProvider||Main Speakers", "--to:RackHost|NewRack|PostRack: MSP" , "--dryrun" ],
             "cwd": "C:\\Users\\brad\\Documents\\Cantabile\\batchtest"
         }
     ]
