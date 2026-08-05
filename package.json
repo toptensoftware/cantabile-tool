@@ -1,7 +1,7 @@
 {
   "name": "@toptensoftware/cantabile-tool",
   "description": "A command line tool for batch editing Cantabile song and rack files",
-  "version": "0.0.3",
+  "version": "0.0.4",
   "author": "Topten Software",
   "license": "MIT",
   "type": "module",

@@ -86,7 +86,7 @@ It is recommend to always:
 The following commands are available:
 
 * `mapRoutes` - remaps routes from one port to another
-* `removeRack` - removes a linked rack from all processed files
+* `removeLinkedRack` - removes a linked rack from all processed files
 * `listRacks` - lists all referenced racks
 * need something else?  [Let me know](https://www.cantabilesoftware.com/contact). Or, write it yourself and send me a PR.
 
@@ -116,15 +116,27 @@ npx toptensoftware/cantabile-tool listRacks --songs --racks
 ```
 
 
-## Remove Rack Command
+## Remove Linked Rack Command
 
-The `removeRack` command removes a specified linked rack from all processed files.
+The `removeLinkedRack` command removes a specified linked rack from all processed files.
 
 eg: To remove all references to linked rack `MyRack.cantabileRack` use this command.
 
 ```
-npx toptensoftware/cantabile-tool removeRack --songs --basename:MyRack
+npx toptensoftware/cantabile-tool removeLinkedRack --songs --basename:MyRack
 ```
+
+There are three options for specifying which rack to remove:
+
+* `--basename:<filaname>` - matches any rack where the file name part of the full path matches `<filename>`.
+* `--rel:<relativePath>` - only matches racks where the stored relative path exactly matches `<relativePath>`
+* `--full:<fullPath>` - only matches racks where the stored full path exactly matches `<fullPath>`
+
+The stored relative and full paths can be inspected using the `listRacks` command.
+
+When using `--basename` the `.cantabileRack` file extension can be omitted.
+
+
 
 ## Map Routes Command
 
