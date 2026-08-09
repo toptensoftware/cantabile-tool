@@ -17,7 +17,37 @@ Before using you should absolutely ***BACKUP EVERYTHING***.
 
 ## Installation
 
-You don't need to install this tool directly however you do need to have NodeJS installed.
+You don't need to install this tool directly however you do need to have Git and NodeJS installed.
+
+### Install Git (Windows)
+
+1. Download the installer
+
+    - Go to [git-scm.com/download/win](https://git-scm.com/download/win)
+    - The download should start automatically for the 64-bit version. If not, click the **64-bit Git for Windows Setup** link.
+
+2. Run the installer
+
+    - Double-click the downloaded `.exe` file
+    - You may see a Windows permission prompt — click **Yes** to allow it
+    - Click **Next** through the setup wizard, accepting the default options unless you have a specific reason to change them
+    - Click **Install**, then **Finish**
+
+3. Verify the installation
+
+    Open **Command Prompt** (search for "cmd" in the Start menu) or **PowerShell**, then run:
+
+    ```
+    git --version
+    ```
+
+    This should print something like `git version 2.x.x.windows.x`
+
+    > **Note:** If you just installed and the command isn't recognized, close and reopen your Command Prompt/PowerShell window — the PATH update sometimes needs a fresh terminal session to take effect.
+
+    ---
+
+### Install Node.js
 
 1. Download the installer
 
